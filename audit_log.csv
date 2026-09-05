@@ -50,8 +50,8 @@ ORD-1048,PAYMENT,18900.00,2026-03-02,MATCHED,UTR5048,Layer 2 - Fuzzy Match,0.9,"
 ORD-1049,PAYMENT,3200.00,2026-03-02,MATCHED,UTR5049,Layer 2 - Fuzzy Match,0.9,"Settlement lag match (Exact amount, 1 days lag, order_id/name match)"
 ORD-1050,PAYMENT,14200.00,2026-03-02,MATCHED,UTR5050,Layer 2 - Fuzzy Match,0.9,"Settlement lag match (Exact amount, 3 days lag, order_id/name match)"
 ORD-1051,PAYMENT,15000.00,2026-03-04,MATCHED,"UTR5051,UTR5052",Layer 2 - Fuzzy Match (Split Settlement),0.95,"Payment split across 2 bank credits: UTR5051, UTR5052."
-ORD-1052,PAYMENT,6400.00,2026-03-05,MATCHED,UTR5053,Layer 3 - LLM Match,0.95,"LLM Match (Conf: 0.95): Candidate UTR5053 matched with score 0.95 based on: Exact amount match, Date lag 1d, Customer name narration similarity (55%)"
-ORD-1053,PAYMENT,8500.00,2026-03-05,MATCHED,UTR5054,Layer 3 - LLM Match,0.95,"LLM Match (Conf: 0.95): Candidate UTR5054 matched with score 0.95 based on: Exact amount match, Date lag 2d, Customer name narration similarity (55%)"
+ORD-1052,PAYMENT,6400.00,2026-03-05,MATCHED,UTR5053,Layer 3 - LLM Match,0.95,"LLM Match (Conf: 0.95): The candidate entry matches the exact amount, payment mode (UPI), has a standard 1-day date lag, and the narration specifically references the customer 'R_Verma'."
+ORD-1053,PAYMENT,8500.00,2026-03-05,MATCHED,UTR5054,Layer 3 - LLM Match,0.95,"LLM Match (Conf: 0.95): The candidate bank entry matches the exact payment amount of 8500.0, falls within a standard 2-day settlement lag for NETBANKING, and contains the customer name abbreviation 'APatel_Remit' in the narration."
 ORD-1054,PAYMENT,12000.00,2026-03-05,MATCHED,UTR5055,Layer 2 - Fuzzy Match,0.9,"Settlement lag match (Exact amount, 1 days lag, order_id/name match)"
 ORD-1055,PAYMENT,7200.00,2026-03-05,UNMATCHED,NONE,Layer 4 - Exception,0.0,No candidate bank entry found within amount and date bounds.
 ORD-1056,PAYMENT,3100.00,2026-03-06,UNMATCHED,NONE,Layer 4 - Exception,0.0,No candidate bank entry found within amount and date bounds.
@@ -64,7 +64,7 @@ UTR5040,BANK_STATEMENT,19330.67,2026-03-03,MATCHED,ORD-1040,Layer 1 - Exact Matc
 UTR5047,BANK_STATEMENT,4500.00,2026-03-04,MATCHED,ORD-1047,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1047: Settlement lag match (Exact amount, 2 days lag, order_id/name match)"
 UTR5045,BANK_STATEMENT,8019.60,2026-03-03,MATCHED,ORD-1045,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1045: Fee deduction match (2.20% fee, date lag 0d, name fuzzy 29)"
 UTR5030,BANK_STATEMENT,4000.35,2026-03-02,MATCHED,ORD-1030,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1030.
-UTR5054,BANK_STATEMENT,8500.00,2026-03-07,MATCHED,ORD-1053,Layer 3 - LLM Match,0.95,"LLM Matched with payment ORD-1053: Candidate UTR5054 matched with score 0.95 based on: Exact amount match, Date lag 2d, Customer name narration similarity (55%)"
+UTR5054,BANK_STATEMENT,8500.00,2026-03-07,MATCHED,ORD-1053,Layer 3 - LLM Match,0.95,"LLM Matched with payment ORD-1053: The candidate bank entry matches the exact payment amount of 8500.0, falls within a standard 2-day settlement lag for NETBANKING, and contains the customer name abbreviation 'APatel_Remit' in the narration."
 UTR5022,BANK_STATEMENT,15423.71,2026-03-02,MATCHED,ORD-1022,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1022.
 UTR5015,BANK_STATEMENT,14025.00,2026-03-06,MATCHED,ORD-1015,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1015.
 UTR9001,BANK_STATEMENT,450.00,2026-03-02,UNMATCHED,NONE,Layer 4 - Exception,0.0,Bank credit of 450.0 has no corresponding payment in gateway export. Narration: CREDIT_INTEREST/HDFC_BANK_SAVINGS
@@ -106,7 +106,7 @@ UTR5010,BANK_STATEMENT,4309.25,2026-03-03,MATCHED,ORD-1010,Layer 1 - Exact Match
 UTR5013,BANK_STATEMENT,20274.64,2026-03-06,MATCHED,ORD-1013,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1013.
 UTR5039,BANK_STATEMENT,17201.90,2026-03-05,MATCHED,ORD-1039,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1039.
 UTR5055,BANK_STATEMENT,12000.00,2026-03-06,MATCHED,ORD-1054,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1054: Settlement lag match (Exact amount, 1 days lag, order_id/name match)"
-UTR5053,BANK_STATEMENT,6400.00,2026-03-06,MATCHED,ORD-1052,Layer 3 - LLM Match,0.95,"LLM Matched with payment ORD-1052: Candidate UTR5053 matched with score 0.95 based on: Exact amount match, Date lag 1d, Customer name narration similarity (55%)"
+UTR5053,BANK_STATEMENT,6400.00,2026-03-06,MATCHED,ORD-1052,Layer 3 - LLM Match,0.95,"LLM Matched with payment ORD-1052: The candidate entry matches the exact amount, payment mode (UPI), has a standard 1-day date lag, and the narration specifically references the customer 'R_Verma'."
 UTR5020,BANK_STATEMENT,4485.03,2026-03-03,MATCHED,ORD-1020,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1020.
 UTR5041,BANK_STATEMENT,7690.75,2026-03-02,MATCHED,ORD-1041,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1041.
 UTR5007,BANK_STATEMENT,5900.80,2026-03-05,MATCHED,ORD-1007,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1007.
