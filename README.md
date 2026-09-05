@@ -1,6 +1,8 @@
 # ⚡ Multi-Source Financial Reconciliation Agent
 **Track 04: AI Finance Controller — Razorpay AI Buildathon**
 
+🔗 **Public Repository**: [https://github.com/praveen131106/reconciliation-agent](https://github.com/praveen131106/reconciliation-agent)
+
 An automated, competition-grade multi-source transaction reconciliation engine designed to close financial settlement loops between gateway payment feeds (`payments.csv`) and bank statement line items (`bank_statement.csv`). Built with a 4-layer matching architecture, strict confidence guardrails, complete audit trail logging, and honest metrics.
 
 ---
