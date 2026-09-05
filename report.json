@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "total_gateway_payments": 57,
+    "total_bank_statement_lines": 58,
+    "matched_payments": 54,
+    "unmatched_payments": 3,
+    "match_rate_pct": 94.74,
+    "total_records_processed": 115
+  },
+  "layer_breakdown": {
+    "layer_1_exact_match": 42,
+    "layer_2_fuzzy_match": 10,
+    "layer_3_llm_match": 2,
+    "layer_4_exceptions": 3
+  },
+  "exceptions_summary": {
+    "total_exceptions": 6,
+    "reason_code_counts": {
+      "NO_CANDIDATE": 3,
+      "UNMATCHED_BANK_CREDIT": 3
+    }
+  },
+  "configuration": {
+    "fee_tolerance_pct": 0.025,
+    "max_date_lag_days": 3,
+    "fuzzy_name_threshold": 70.0,
+    "llm_confidence_threshold": 0.75
+  }
+}

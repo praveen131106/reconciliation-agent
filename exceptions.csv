@@ -1,0 +1,7 @@
+record_id,source,amount,date,customer_name,reason_code,what_was_tried
+ORD-1055,GATEWAY_PAYMENT,7200.00,2026-03-05,Harish Varma,NO_CANDIDATE,No candidate bank entry found within amount and date bounds.
+ORD-1056,GATEWAY_PAYMENT,3100.00,2026-03-06,Nisha Rastogi,NO_CANDIDATE,No candidate bank entry found within amount and date bounds.
+ORD-1057,GATEWAY_PAYMENT,19500.00,2026-03-07,Rajesh Khanna,NO_CANDIDATE,No candidate bank entry found within amount and date bounds.
+UTR9001,BANK_STATEMENT,450.00,2026-03-02,N/A,UNMATCHED_BANK_CREDIT,Bank credit of 450.0 has no corresponding payment in gateway export. Narration: CREDIT_INTEREST/HDFC_BANK_SAVINGS
+UTR9002,BANK_STATEMENT,3200.00,2026-03-05,N/A,UNMATCHED_BANK_CREDIT,Bank credit of 3200.0 has no corresponding payment in gateway export. Narration: TAX_REFUND/INCOME_TAX_DEPT_GOI
+UTR9003,BANK_STATEMENT,50000.00,2026-03-08,N/A,UNMATCHED_BANK_CREDIT,Bank credit of 50000.0 has no corresponding payment in gateway export. Narration: DIRECT_WIRE/CORP_INVESTOR_TRF

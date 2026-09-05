@@ -1,0 +1,116 @@
+record_id,source,amount,date,status,matched_partner,layer_resolved,confidence_score,audit_notes
+ORD-1001,PAYMENT,16165.96,2026-03-01,MATCHED,UTR5001,Layer 1 - Exact Match,1.0,"Exact amount (16165.96), date (2026-03-01), and order_id found in narration."
+ORD-1002,PAYMENT,6499.85,2026-03-02,MATCHED,UTR5002,Layer 1 - Exact Match,1.0,"Exact amount (6499.85), date (2026-03-02), and order_id found in narration."
+ORD-1003,PAYMENT,17079.14,2026-03-05,MATCHED,UTR5003,Layer 1 - Exact Match,1.0,"Exact amount (17079.14), date (2026-03-05), and order_id found in narration."
+ORD-1004,PAYMENT,14967.07,2026-03-01,MATCHED,UTR5004,Layer 1 - Exact Match,1.0,"Exact amount (14967.07), date (2026-03-01), and order_id found in narration."
+ORD-1005,PAYMENT,2795.53,2026-03-02,MATCHED,UTR5005,Layer 1 - Exact Match,1.0,"Exact amount (2795.53), date (2026-03-02), and order_id found in narration."
+ORD-1006,PAYMENT,14250.50,2026-03-06,MATCHED,UTR5006,Layer 1 - Exact Match,1.0,"Exact amount (14250.5), date (2026-03-06), and order_id found in narration."
+ORD-1007,PAYMENT,5900.80,2026-03-05,MATCHED,UTR5007,Layer 1 - Exact Match,1.0,"Exact amount (5900.8), date (2026-03-05), and order_id found in narration."
+ORD-1008,PAYMENT,20331.05,2026-03-01,MATCHED,UTR5008,Layer 1 - Exact Match,1.0,"Exact amount (20331.05), date (2026-03-01), and order_id found in narration."
+ORD-1009,PAYMENT,17604.42,2026-03-03,MATCHED,UTR5009,Layer 1 - Exact Match,1.0,"Exact amount (17604.42), date (2026-03-03), and order_id found in narration."
+ORD-1010,PAYMENT,4309.25,2026-03-03,MATCHED,UTR5010,Layer 1 - Exact Match,1.0,"Exact amount (4309.25), date (2026-03-03), and order_id found in narration."
+ORD-1011,PAYMENT,2772.27,2026-03-01,MATCHED,UTR5011,Layer 1 - Exact Match,1.0,"Exact amount (2772.27), date (2026-03-01), and order_id found in narration."
+ORD-1012,PAYMENT,21263.61,2026-03-05,MATCHED,UTR5012,Layer 1 - Exact Match,1.0,"Exact amount (21263.61), date (2026-03-05), and order_id found in narration."
+ORD-1013,PAYMENT,20274.64,2026-03-06,MATCHED,UTR5013,Layer 1 - Exact Match,1.0,"Exact amount (20274.64), date (2026-03-06), and order_id found in narration."
+ORD-1014,PAYMENT,13637.59,2026-03-04,MATCHED,UTR5014,Layer 1 - Exact Match,1.0,"Exact amount (13637.59), date (2026-03-04), and order_id found in narration."
+ORD-1015,PAYMENT,14025.00,2026-03-06,MATCHED,UTR5015,Layer 1 - Exact Match,1.0,"Exact amount (14025.0), date (2026-03-06), and order_id found in narration."
+ORD-1016,PAYMENT,14645.13,2026-03-06,MATCHED,UTR5016,Layer 1 - Exact Match,1.0,"Exact amount (14645.13), date (2026-03-06), and order_id found in narration."
+ORD-1017,PAYMENT,1622.70,2026-03-02,MATCHED,UTR5017,Layer 1 - Exact Match,1.0,"Exact amount (1622.7), date (2026-03-02), and order_id found in narration."
+ORD-1018,PAYMENT,24637.93,2026-03-02,MATCHED,UTR5018,Layer 1 - Exact Match,1.0,"Exact amount (24637.93), date (2026-03-02), and order_id found in narration."
+ORD-1019,PAYMENT,9813.09,2026-03-04,MATCHED,UTR5019,Layer 1 - Exact Match,1.0,"Exact amount (9813.09), date (2026-03-04), and order_id found in narration."
+ORD-1020,PAYMENT,4485.03,2026-03-03,MATCHED,UTR5020,Layer 1 - Exact Match,1.0,"Exact amount (4485.03), date (2026-03-03), and order_id found in narration."
+ORD-1021,PAYMENT,16919.29,2026-03-06,MATCHED,UTR5021,Layer 1 - Exact Match,1.0,"Exact amount (16919.29), date (2026-03-06), and order_id found in narration."
+ORD-1022,PAYMENT,15423.71,2026-03-02,MATCHED,UTR5022,Layer 1 - Exact Match,1.0,"Exact amount (15423.71), date (2026-03-02), and order_id found in narration."
+ORD-1023,PAYMENT,4503.36,2026-03-04,MATCHED,UTR5023,Layer 1 - Exact Match,1.0,"Exact amount (4503.36), date (2026-03-04), and order_id found in narration."
+ORD-1024,PAYMENT,24743.32,2026-03-06,MATCHED,UTR5024,Layer 1 - Exact Match,1.0,"Exact amount (24743.32), date (2026-03-06), and order_id found in narration."
+ORD-1025,PAYMENT,17273.05,2026-03-01,MATCHED,UTR5025,Layer 1 - Exact Match,1.0,"Exact amount (17273.05), date (2026-03-01), and order_id found in narration."
+ORD-1026,PAYMENT,20634.16,2026-03-03,MATCHED,UTR5026,Layer 1 - Exact Match,1.0,"Exact amount (20634.16), date (2026-03-03), and order_id found in narration."
+ORD-1027,PAYMENT,7059.65,2026-03-02,MATCHED,UTR5027,Layer 1 - Exact Match,1.0,"Exact amount (7059.65), date (2026-03-02), and order_id found in narration."
+ORD-1028,PAYMENT,5709.35,2026-03-04,MATCHED,UTR5028,Layer 1 - Exact Match,1.0,"Exact amount (5709.35), date (2026-03-04), and order_id found in narration."
+ORD-1029,PAYMENT,22174.74,2026-03-06,MATCHED,UTR5029,Layer 1 - Exact Match,1.0,"Exact amount (22174.74), date (2026-03-06), and order_id found in narration."
+ORD-1030,PAYMENT,4000.35,2026-03-02,MATCHED,UTR5030,Layer 1 - Exact Match,1.0,"Exact amount (4000.35), date (2026-03-02), and order_id found in narration."
+ORD-1031,PAYMENT,18752.23,2026-03-05,MATCHED,UTR5031,Layer 1 - Exact Match,1.0,"Exact amount (18752.23), date (2026-03-05), and order_id found in narration."
+ORD-1032,PAYMENT,18801.84,2026-03-04,MATCHED,UTR5032,Layer 1 - Exact Match,1.0,"Exact amount (18801.84), date (2026-03-04), and order_id found in narration."
+ORD-1033,PAYMENT,9368.91,2026-03-02,MATCHED,UTR5033,Layer 1 - Exact Match,1.0,"Exact amount (9368.91), date (2026-03-02), and order_id found in narration."
+ORD-1034,PAYMENT,2727.28,2026-03-01,MATCHED,UTR5034,Layer 1 - Exact Match,1.0,"Exact amount (2727.28), date (2026-03-01), and order_id found in narration."
+ORD-1035,PAYMENT,4244.61,2026-03-02,MATCHED,UTR5035,Layer 1 - Exact Match,1.0,"Exact amount (4244.61), date (2026-03-02), and order_id found in narration."
+ORD-1036,PAYMENT,15112.02,2026-03-04,MATCHED,UTR5036,Layer 1 - Exact Match,1.0,"Exact amount (15112.02), date (2026-03-04), and order_id found in narration."
+ORD-1037,PAYMENT,15099.27,2026-03-04,MATCHED,UTR5037,Layer 1 - Exact Match,1.0,"Exact amount (15099.27), date (2026-03-04), and order_id found in narration."
+ORD-1038,PAYMENT,24291.42,2026-03-01,MATCHED,UTR5038,Layer 1 - Exact Match,1.0,"Exact amount (24291.42), date (2026-03-01), and order_id found in narration."
+ORD-1039,PAYMENT,17201.90,2026-03-05,MATCHED,UTR5039,Layer 1 - Exact Match,1.0,"Exact amount (17201.9), date (2026-03-05), and order_id found in narration."
+ORD-1040,PAYMENT,19330.67,2026-03-03,MATCHED,UTR5040,Layer 1 - Exact Match,1.0,"Exact amount (19330.67), date (2026-03-03), and order_id found in narration."
+ORD-1041,PAYMENT,7690.75,2026-03-02,MATCHED,UTR5041,Layer 1 - Exact Match,1.0,"Exact amount (7690.75), date (2026-03-02), and order_id found in narration."
+ORD-1042,PAYMENT,579.51,2026-03-06,MATCHED,UTR5042,Layer 1 - Exact Match,1.0,"Exact amount (579.51), date (2026-03-06), and order_id found in narration."
+ORD-1043,PAYMENT,10000.00,2026-03-03,MATCHED,UTR5043,Layer 2 - Fuzzy Match,0.9,"Fee deduction match (2.00% fee, date lag 0d, name fuzzy 25)"
+ORD-1044,PAYMENT,15500.00,2026-03-03,MATCHED,UTR5044,Layer 2 - Fuzzy Match,0.9,"Fee deduction match (1.80% fee, date lag 0d, name fuzzy 20)"
+ORD-1045,PAYMENT,8200.00,2026-03-03,MATCHED,UTR5045,Layer 2 - Fuzzy Match,0.9,"Fee deduction match (2.20% fee, date lag 0d, name fuzzy 29)"
+ORD-1046,PAYMENT,25000.00,2026-03-03,MATCHED,UTR5046,Layer 2 - Fuzzy Match,0.9,"Fee deduction match (2.00% fee, date lag 0d, name fuzzy 36)"
+ORD-1047,PAYMENT,4500.00,2026-03-02,MATCHED,UTR5047,Layer 2 - Fuzzy Match,0.9,"Settlement lag match (Exact amount, 2 days lag, order_id/name match)"
+ORD-1048,PAYMENT,18900.00,2026-03-02,MATCHED,UTR5048,Layer 2 - Fuzzy Match,0.9,"Settlement lag match (Exact amount, 3 days lag, order_id/name match)"
+ORD-1049,PAYMENT,3200.00,2026-03-02,MATCHED,UTR5049,Layer 2 - Fuzzy Match,0.9,"Settlement lag match (Exact amount, 1 days lag, order_id/name match)"
+ORD-1050,PAYMENT,14200.00,2026-03-02,MATCHED,UTR5050,Layer 2 - Fuzzy Match,0.9,"Settlement lag match (Exact amount, 3 days lag, order_id/name match)"
+ORD-1051,PAYMENT,15000.00,2026-03-04,MATCHED,"UTR5051,UTR5052",Layer 2 - Fuzzy Match (Split Settlement),0.95,"Payment split across 2 bank credits: UTR5051, UTR5052."
+ORD-1052,PAYMENT,6400.00,2026-03-05,MATCHED,UTR5053,Layer 3 - LLM Match,0.95,"LLM Match (Conf: 0.95): Candidate UTR5053 matched with score 0.95 based on: Exact amount match, Date lag 1d, Customer name narration similarity (55%)"
+ORD-1053,PAYMENT,8500.00,2026-03-05,MATCHED,UTR5054,Layer 3 - LLM Match,0.95,"LLM Match (Conf: 0.95): Candidate UTR5054 matched with score 0.95 based on: Exact amount match, Date lag 2d, Customer name narration similarity (55%)"
+ORD-1054,PAYMENT,12000.00,2026-03-05,MATCHED,UTR5055,Layer 2 - Fuzzy Match,0.9,"Settlement lag match (Exact amount, 1 days lag, order_id/name match)"
+ORD-1055,PAYMENT,7200.00,2026-03-05,UNMATCHED,NONE,Layer 4 - Exception,0.0,No candidate bank entry found within amount and date bounds.
+ORD-1056,PAYMENT,3100.00,2026-03-06,UNMATCHED,NONE,Layer 4 - Exception,0.0,No candidate bank entry found within amount and date bounds.
+ORD-1057,PAYMENT,19500.00,2026-03-07,UNMATCHED,NONE,Layer 4 - Exception,0.0,No candidate bank entry found within amount and date bounds.
+UTR5038,BANK_STATEMENT,24291.42,2026-03-01,MATCHED,ORD-1038,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1038.
+UTR5025,BANK_STATEMENT,17273.05,2026-03-01,MATCHED,ORD-1025,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1025.
+UTR5037,BANK_STATEMENT,15099.27,2026-03-04,MATCHED,ORD-1037,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1037.
+UTR5042,BANK_STATEMENT,579.51,2026-03-06,MATCHED,ORD-1042,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1042.
+UTR5040,BANK_STATEMENT,19330.67,2026-03-03,MATCHED,ORD-1040,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1040.
+UTR5047,BANK_STATEMENT,4500.00,2026-03-04,MATCHED,ORD-1047,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1047: Settlement lag match (Exact amount, 2 days lag, order_id/name match)"
+UTR5045,BANK_STATEMENT,8019.60,2026-03-03,MATCHED,ORD-1045,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1045: Fee deduction match (2.20% fee, date lag 0d, name fuzzy 29)"
+UTR5030,BANK_STATEMENT,4000.35,2026-03-02,MATCHED,ORD-1030,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1030.
+UTR5054,BANK_STATEMENT,8500.00,2026-03-07,MATCHED,ORD-1053,Layer 3 - LLM Match,0.95,"LLM Matched with payment ORD-1053: Candidate UTR5054 matched with score 0.95 based on: Exact amount match, Date lag 2d, Customer name narration similarity (55%)"
+UTR5022,BANK_STATEMENT,15423.71,2026-03-02,MATCHED,ORD-1022,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1022.
+UTR5015,BANK_STATEMENT,14025.00,2026-03-06,MATCHED,ORD-1015,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1015.
+UTR9001,BANK_STATEMENT,450.00,2026-03-02,UNMATCHED,NONE,Layer 4 - Exception,0.0,Bank credit of 450.0 has no corresponding payment in gateway export. Narration: CREDIT_INTEREST/HDFC_BANK_SAVINGS
+UTR5048,BANK_STATEMENT,18900.00,2026-03-05,MATCHED,ORD-1048,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1048: Settlement lag match (Exact amount, 3 days lag, order_id/name match)"
+UTR5044,BANK_STATEMENT,15221.00,2026-03-03,MATCHED,ORD-1044,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1044: Fee deduction match (1.80% fee, date lag 0d, name fuzzy 20)"
+UTR5050,BANK_STATEMENT,14200.00,2026-03-05,MATCHED,ORD-1050,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1050: Settlement lag match (Exact amount, 3 days lag, order_id/name match)"
+UTR5014,BANK_STATEMENT,13637.59,2026-03-04,MATCHED,ORD-1014,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1014.
+UTR5017,BANK_STATEMENT,1622.70,2026-03-02,MATCHED,ORD-1017,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1017.
+UTR5009,BANK_STATEMENT,17604.42,2026-03-03,MATCHED,ORD-1009,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1009.
+UTR5006,BANK_STATEMENT,14250.50,2026-03-06,MATCHED,ORD-1006,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1006.
+UTR5027,BANK_STATEMENT,7059.65,2026-03-02,MATCHED,ORD-1027,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1027.
+UTR5026,BANK_STATEMENT,20634.16,2026-03-03,MATCHED,ORD-1026,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1026.
+UTR5023,BANK_STATEMENT,4503.36,2026-03-04,MATCHED,ORD-1023,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1023.
+UTR5005,BANK_STATEMENT,2795.53,2026-03-02,MATCHED,ORD-1005,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1005.
+UTR5018,BANK_STATEMENT,24637.93,2026-03-02,MATCHED,ORD-1018,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1018.
+UTR5028,BANK_STATEMENT,5709.35,2026-03-04,MATCHED,ORD-1028,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1028.
+UTR5051,BANK_STATEMENT,10000.00,2026-03-05,MATCHED,ORD-1051,Layer 2 - Fuzzy Match (Split Settlement),0.95,Split settlement part (10000.0) summing to full payment amount 15000.0.
+UTR5036,BANK_STATEMENT,15112.02,2026-03-04,MATCHED,ORD-1036,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1036.
+UTR5031,BANK_STATEMENT,18752.23,2026-03-05,MATCHED,ORD-1031,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1031.
+UTR5003,BANK_STATEMENT,17079.14,2026-03-05,MATCHED,ORD-1003,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1003.
+UTR5019,BANK_STATEMENT,9813.09,2026-03-04,MATCHED,ORD-1019,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1019.
+UTR5029,BANK_STATEMENT,22174.74,2026-03-06,MATCHED,ORD-1029,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1029.
+UTR5043,BANK_STATEMENT,9800.00,2026-03-03,MATCHED,ORD-1043,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1043: Fee deduction match (2.00% fee, date lag 0d, name fuzzy 25)"
+UTR5004,BANK_STATEMENT,14967.07,2026-03-01,MATCHED,ORD-1004,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1004.
+UTR5016,BANK_STATEMENT,14645.13,2026-03-06,MATCHED,ORD-1016,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1016.
+UTR5052,BANK_STATEMENT,5000.00,2026-03-05,MATCHED,ORD-1051,Layer 2 - Fuzzy Match (Split Settlement),0.95,Split settlement part (5000.0) summing to full payment amount 15000.0.
+UTR5046,BANK_STATEMENT,24500.00,2026-03-03,MATCHED,ORD-1046,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1046: Fee deduction match (2.00% fee, date lag 0d, name fuzzy 36)"
+UTR5008,BANK_STATEMENT,20331.05,2026-03-01,MATCHED,ORD-1008,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1008.
+UTR5002,BANK_STATEMENT,6499.85,2026-03-02,MATCHED,ORD-1002,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1002.
+UTR5032,BANK_STATEMENT,18801.84,2026-03-04,MATCHED,ORD-1032,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1032.
+UTR5021,BANK_STATEMENT,16919.29,2026-03-06,MATCHED,ORD-1021,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1021.
+UTR9002,BANK_STATEMENT,3200.00,2026-03-05,UNMATCHED,NONE,Layer 4 - Exception,0.0,Bank credit of 3200.0 has no corresponding payment in gateway export. Narration: TAX_REFUND/INCOME_TAX_DEPT_GOI
+UTR5001,BANK_STATEMENT,16165.96,2026-03-01,MATCHED,ORD-1001,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1001.
+UTR5034,BANK_STATEMENT,2727.28,2026-03-01,MATCHED,ORD-1034,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1034.
+UTR5035,BANK_STATEMENT,4244.61,2026-03-02,MATCHED,ORD-1035,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1035.
+UTR5011,BANK_STATEMENT,2772.27,2026-03-01,MATCHED,ORD-1011,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1011.
+UTR5024,BANK_STATEMENT,24743.32,2026-03-06,MATCHED,ORD-1024,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1024.
+UTR5010,BANK_STATEMENT,4309.25,2026-03-03,MATCHED,ORD-1010,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1010.
+UTR5013,BANK_STATEMENT,20274.64,2026-03-06,MATCHED,ORD-1013,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1013.
+UTR5039,BANK_STATEMENT,17201.90,2026-03-05,MATCHED,ORD-1039,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1039.
+UTR5055,BANK_STATEMENT,12000.00,2026-03-06,MATCHED,ORD-1054,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1054: Settlement lag match (Exact amount, 1 days lag, order_id/name match)"
+UTR5053,BANK_STATEMENT,6400.00,2026-03-06,MATCHED,ORD-1052,Layer 3 - LLM Match,0.95,"LLM Matched with payment ORD-1052: Candidate UTR5053 matched with score 0.95 based on: Exact amount match, Date lag 1d, Customer name narration similarity (55%)"
+UTR5020,BANK_STATEMENT,4485.03,2026-03-03,MATCHED,ORD-1020,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1020.
+UTR5041,BANK_STATEMENT,7690.75,2026-03-02,MATCHED,ORD-1041,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1041.
+UTR5007,BANK_STATEMENT,5900.80,2026-03-05,MATCHED,ORD-1007,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1007.
+UTR9003,BANK_STATEMENT,50000.00,2026-03-08,UNMATCHED,NONE,Layer 4 - Exception,0.0,Bank credit of 50000.0 has no corresponding payment in gateway export. Narration: DIRECT_WIRE/CORP_INVESTOR_TRF
+UTR5012,BANK_STATEMENT,21263.61,2026-03-05,MATCHED,ORD-1012,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1012.
+UTR5049,BANK_STATEMENT,3200.00,2026-03-03,MATCHED,ORD-1049,Layer 2 - Fuzzy Match,0.9,"Matched payment ORD-1049: Settlement lag match (Exact amount, 1 days lag, order_id/name match)"
+UTR5033,BANK_STATEMENT,9368.91,2026-03-02,MATCHED,ORD-1033,Layer 1 - Exact Match,1.0,Exact match with payment ORD-1033.
