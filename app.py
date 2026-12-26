@@ -59,19 +59,24 @@ st.markdown('<div class="sub-header">Multi-Source Financial Reconciliation Engin
 # Sidebar controls
 st.sidebar.image("https://razorpay.com/assets/razorpay-logo.svg", width=180)
 st.sidebar.markdown("---")
-st.sidebar.header("🕹️ Execution Controls")
-
-if st.sidebar.button("🔄 Generate & Run Full Batch", type="primary", use_container_width=True):
-    with st.spinner("Generating synthetic data and running reconciliation pipeline..."):
-        subprocess.run([sys.executable, "generate_data.py"], check=True)
-        subprocess.run([sys.executable, "reconcile.py"], check=True)
-    st.sidebar.success("Pipeline executed successfully!")
-
-st.sidebar.markdown("---")
 st.sidebar.header("⚙️ Rule Guardrails")
 fee_tol = st.sidebar.slider("Gateway Fee Tolerance %", 0.0, 5.0, 2.5, 0.1) / 100.0
 date_lag = st.sidebar.slider("Max Settlement Lag (Days)", 0, 7, 3)
 llm_thresh = st.sidebar.slider("LLM Confidence Threshold", 0.50, 0.95, 0.75, 0.05)
+
+# The run button comes after the sliders so that their values are used
+if st.sidebar.button("🔄 Generate & Run Full Batch", type="primary", use_container_width=True):
+    run_env = {
+        **os.environ,
+        "FEE_TOLERANCE_PCT": str(fee_tol),
+        "MAX_DATE_LAG_DAYS": str(date_lag),
+        "LLM_CONFIDENCE_THRESHOLD": str(llm_thresh),
+    }
+    with st.spinner("Generating synthetic data and running reconciliation pipeline..."):
+        subprocess.run([sys.executable, "generate_data.py"], check=True)
+        subprocess.run([sys.executable, "reconcile.py"], check=True, env=run_env)
+    st.cache_data.clear()
+    st.sidebar.success("Pipeline executed successfully!")
 
 # Load data artifacts
 @st.cache_data(ttl=5)
@@ -114,7 +119,7 @@ if report:
         with col_chart:
             st.subheader("Matching Distribution by Layer")
             layer_data = pd.DataFrame({
-                "Layer": ["Layer 1 (Exact)", "Layer 2 (Fuzzy / Rules)", "Layer 3 (LLM-Assisted)", "Layer 4 (Exceptions)"],
+                "Layer": ["Layer 1 (Exact)", "Layer 2 (Fuzzy / Rules)", "Layer 3 (Ambiguous)", "Layer 4 (Exceptions)"],
                 "Count": [
                     layers["layer_1_exact_match"],
                     layers["layer_2_fuzzy_match"],
@@ -128,7 +133,7 @@ if report:
             st.subheader("Layer Performance")
             st.write(f"• **Layer 1 (Exact Amount, Date & Order ID)**: {layers['layer_1_exact_match']} matches")
             st.write(f"• **Layer 2 (Fee Variance & Settlement Lag)**: {layers['layer_2_fuzzy_match']} matches")
-            st.write(f"• **Layer 3 (LLM Ambiguity Resolution)**: {layers['layer_3_llm_match']} matches")
+            st.write(f"• **Layer 3 (Gemini, or local rules without a key)**: {layers['layer_3_llm_match']} matches")
             st.write(f"• **Layer 4 (Unresolved Exceptions)**: {layers['layer_4_exceptions']} records")
             
             st.markdown("---")

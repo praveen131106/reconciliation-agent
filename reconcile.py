@@ -30,10 +30,11 @@ if sys.platform == "win32":
 # ==========================================
 # CONFIGURABLE RECONCILIATION PARAMETERS
 # ==========================================
-FEE_TOLERANCE_PCT = 0.025      # Max 2.5% MDR fee tolerance window
-MAX_DATE_LAG_DAYS = 3          # Max ±3 days settlement lag window
+# The dashboard sliders set these through environment variables.
+FEE_TOLERANCE_PCT = float(os.environ.get("FEE_TOLERANCE_PCT", 0.025))   # Max 2.5% MDR fee tolerance window
+MAX_DATE_LAG_DAYS = int(os.environ.get("MAX_DATE_LAG_DAYS", 3))         # Max ±3 days settlement lag window
 FUZZY_NAME_THRESHOLD = 70.0    # RapidFuzz string match cutoff
-LLM_CONFIDENCE_THRESHOLD = 0.75 # Hard confidence threshold for Layer 3 LLM matches
+LLM_CONFIDENCE_THRESHOLD = float(os.environ.get("LLM_CONFIDENCE_THRESHOLD", 0.75))  # Hard confidence threshold for Layer 3 LLM matches
 
 
 def load_data(payments_path="payments.csv", bank_path="bank_statement.csv"):
@@ -47,6 +48,31 @@ def load_data(payments_path="payments.csv", bank_path="bank_statement.csv"):
     bank_df["date"] = pd.to_datetime(bank_df["date"])
 
     return payments_df, bank_df
+
+
+def validate_llm_result(result, candidate_bank_entries):
+    """
+    Guardrail: never trust the model's JSON as it is.
+    Returns a clean result, or None when the model named a bank entry it was not
+    shown (a hallucinated UTR) or a confidence that is not a number from 0 to 1.
+    """
+    if not isinstance(result, dict):
+        return None
+    try:
+        confidence = float(result.get("confidence"))
+    except (TypeError, ValueError):
+        return None
+    if not 0.0 <= confidence <= 1.0:
+        return None
+    matched_utr = result.get("matched_utr")
+    if matched_utr is not None and matched_utr not in {b["utr"] for b in candidate_bank_entries}:
+        return None
+    return {
+        "matched_utr": matched_utr,
+        "confidence": confidence,
+        "reasoning": str(result.get("reasoning", "")),
+        "engine": "gemini"
+    }
 
 
 def call_llm_ambiguity_solver(payment, candidate_bank_entries):
@@ -92,8 +118,9 @@ def call_llm_ambiguity_solver(payment, candidate_bank_entries):
         try:
             import requests
 
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?key={api_key}"
-            headers = {"Content-Type": "application/json"}
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent"
+            # Key goes in a header: a key in the URL ends up in error messages and proxy logs
+            headers = {"Content-Type": "application/json", "x-goog-api-key": api_key}
 
             body = {
                 "contents": [
@@ -126,7 +153,10 @@ def call_llm_ambiguity_solver(payment, candidate_bank_entries):
 
                 if json_match:
                     print("✅ Gemini response parsed successfully")
-                    return json.loads(json_match.group(0))
+                    result = validate_llm_result(json.loads(json_match.group(0)), candidate_bank_entries)
+                    if result:
+                        return result
+                    print("❌ Gemini answer rejected: UTR is not one of the candidates, or fields are invalid")
 
                 print("❌ Gemini returned 200 but no valid JSON response was found")
                 print("⚠️ Using local fallback evaluator instead")
@@ -211,7 +241,8 @@ def call_llm_ambiguity_solver(payment, candidate_bank_entries):
         if best_conf >= LLM_CONFIDENCE_THRESHOLD
         else None,
         "confidence": round(best_conf, 2),
-        "reasoning": best_reason
+        "reasoning": best_reason,
+        "engine": "local_rules"
     }
 
 
@@ -226,6 +257,8 @@ def run_reconciliation():
 
     audit_trail = []
     exceptions = []
+
+    layer_3_engines = {"gemini": 0, "local_rules": 0}
 
     layer_counts = {
         "layer_1_exact": 0,
@@ -481,6 +514,12 @@ def run_reconciliation():
             matched_utr = llm_res.get("matched_utr")
             confidence = llm_res.get("confidence", 0.0)
             reasoning = llm_res.get("reasoning", "")
+            engine = llm_res.get("engine", "local_rules")
+            # The audit trail must say who decided: the model or the offline rules
+            layer_label = (
+                "Layer 3 - LLM Match" if engine == "gemini"
+                else "Layer 3 - Local Rules (LLM not used)"
+            )
 
             # GUARDRAIL ENFORCEMENT:
             # Strictly verify confidence threshold
@@ -494,25 +533,26 @@ def run_reconciliation():
 
                 payment_matches[p_id] = {
                     "matched_partner": matched_utr,
-                    "layer": "Layer 3 - LLM Match",
+                    "layer": layer_label,
                     "confidence": confidence,
                     "notes": (
-                        f"LLM Match (Conf: {confidence}): "
+                        f"{layer_label} (Conf: {confidence}): "
                         f"{reasoning}"
                     )
                 }
 
                 bank_matches[matched_utr] = {
                     "matched_partner": p_id,
-                    "layer": "Layer 3 - LLM Match",
+                    "layer": layer_label,
                     "confidence": confidence,
                     "notes": (
-                        f"LLM Matched with payment {p_id}: "
+                        f"{layer_label} with payment {p_id}: "
                         f"{reasoning}"
                     )
                 }
 
                 layer_counts["layer_3_llm"] += 1
+                layer_3_engines[engine] += 1
 
             else:
                 # LLM confidence was below threshold
@@ -718,6 +758,7 @@ def run_reconciliation():
             "layer_3_llm_match": layer_counts["layer_3_llm"],
             "layer_4_exceptions": layer_counts["layer_4_exceptions"]
         },
+        "layer_3_decided_by": layer_3_engines,
         "exceptions_summary": {
             "total_exceptions": len(exceptions),
             "reason_code_counts": (
@@ -831,8 +872,9 @@ def run_reconciliation():
         f"{layer_counts['layer_2_fuzzy']}"
     )
     print(
-        f"  • Layer 3 (LLM-Assisted)    : "
-        f"{layer_counts['layer_3_llm']}"
+        f"  • Layer 3 (Ambiguous)       : "
+        f"{layer_counts['layer_3_llm']} "
+        f"(Gemini {layer_3_engines['gemini']}, local rules {layer_3_engines['local_rules']})"
     )
     print(
         f"  • Layer 4 (Exceptions)      : "
@@ -844,6 +886,9 @@ def run_reconciliation():
         "report.json, exceptions.csv, audit_log.csv"
     )
     print("========================================================\n")
+
+
+    return report_data
 
 
 if __name__ == "__main__":
