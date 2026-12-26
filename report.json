@@ -13,6 +13,10 @@
     "layer_3_llm_match": 2,
     "layer_4_exceptions": 3
   },
+  "layer_3_decided_by": {
+    "gemini": 0,
+    "local_rules": 2
+  },
   "exceptions_summary": {
     "total_exceptions": 6,
     "reason_code_counts": {
